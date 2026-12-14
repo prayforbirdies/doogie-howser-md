@@ -1,0 +1,28 @@
+{
+  "name": "doogie-howser-md",
+  "displayName": "Doogie Howser, M.D.",
+  "description": "A VS Code theme inspired by Doogie Howser's blue-and-white diary screen.",
+  "version": "0.1.1",
+  "publisher": "prayforbirdies",
+  "license": "MIT",
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/prayforbirdies/doogie-howser-md.git"
+  },
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Doogie Howser, M.D.",
+        "uiTheme": "vs-dark",
+        "path": "./themes/doogie-howser-color-theme.json"
+      }
+    ]
+  }
+}
